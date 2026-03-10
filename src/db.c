@@ -1365,7 +1365,12 @@ void delGenericCommand(client *c, int lazy) {
 }
 
 void delCommand(client *c) {
+    sleep(0.5);
     delGenericCommand(c,server.lazyfree_lazy_user_del);
+}
+
+void pastenCommand(client *c) {
+    addReplyLongLong(c,1337);
 }
 
 /* DELEX key [IFEQ match-value|IFNE match-value|IFDEQ match-digest|IFDNE match-digest]
